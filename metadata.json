@@ -1,0 +1,6 @@
+{
+  "name": "VibeCraft - Social & Creator Monetization Platform",
+  "description": "A high-quality short video, photo & post platform with real-view monetization, creator wallet, direct messaging, live streams, and AI recommendations.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
